@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acesso Administrativo - ICLAD Magazine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-login-page">
+
+    <header>
+        <nav>
+            <a href="index.php" class="logo">
+                <img src="imagens/logo.png" alt="Logo da ICLAD Magazine">
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <div class="form-box">
+                <h2>Acesso Administrativo</h2>
+                <form action="php/admin-processar.php" method="POST">
+                    
+                    <div class="form-group">
+                        <label for="admin-login">Login</label>
+                        <input type="text" id="admin-login" name="login" placeholder="Digite login de acesso" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="admin-senha">Senha</label>
+                        <div class="password-container">
+                            <input type="password" id="senha-admin" name="senha" placeholder="Digite senha de acesso" required>
+                            <img src="imagens/eye-close.svg" alt="Mostrar senha" class="toggle-password" onclick="togglePassword('senha-admin', this)">
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">
+                        <span>Entrar</span>
+                    </button>
+                    <div id="erro-admin" style="text-align: center; margin-top: 10px;"></div>
+                </form>
+            </div>
+        </div>
+
+        <div class="main-bottom"></div>
+
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Formas de Pagamento</h3>
+                <div class="payment-methods">
+                    <div class="payment-item">
+                        <img src="imagens/cartao.svg" alt="Cartão de Crédito/Débito">
+                        <span class="tooltip">Cartão de Crédito/Débito</span>
+                    </div>
+                    <div class="payment-item">
+                        <img src="imagens/pix.svg" alt="Pagamento via Pix">
+                        <span class="tooltip">Pagamento via Pix</span>
+                    </div>
+                    <div class="payment-item">
+                        <img src="imagens/dinheiro.svg" alt="Pagamento em Dinheiro">
+                        <span class="tooltip">Pagamento em Dinheiro</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Horário de Funcionamento</h3>
+                <p>Segunda à Sexta: 08:00 - 19:30</p>
+                <p>Sábado: 07:00 - 19:30</p>
+                <p>Domingo: 07:00 - 12:00</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Endereço da Loja</h3>
+                <p>Estrada de Águas Compridas, 1363</p>
+                <p>Águas Compridas, Olinda/PE</p>
+                <a href="https://g.co/kgs/qSqPUjk" target="_blank" class="maps-link">
+                    <img src="imagens/maps.png" alt="Maps" class="maps-icon">
+                    <span class="maps-tooltip">Como chegar</span>
+                </a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contato & Redes Sociais</h3>
+                <a href="https://wa.me/5581987892982" class="social-link">
+                    <img src="imagens/whatsapp.png" alt="WhatsApp">(81) 98789-2982
+                </a>
+                <a href="https://instagram.com/iclad_magazine" target="_blank" class="social-link">
+                    <img src="imagens/instagram.png" alt="Instagram">@iclad_magazine
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 ICLAD Magazine. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/admin-mensagem.js"></script>
+
+</body>
+</html>
